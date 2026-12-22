@@ -1,0 +1,7 @@
+/.deps/
+/build_*/
+/release/
+/cmake/.CMakeBuildNumber
+*.lock.json
+.vs/
+*.log
